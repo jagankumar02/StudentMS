@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Student Management System</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        
+
+        <div class="logo">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            <h2>StudentMS</h2>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+                <a href="#">
+                    <i class="fa-solid fa-house"></i>
+                    Dashboard
+                </a>
+            </li>
+
+            <li>
+                <a href="student.html">
+                    <i class="fa-solid fa-users"></i>
+                    Students
+                </a>
+            </li>
+
+            <li>
+                <a href="attentance.html">
+                    <i class="fa-solid fa-calendar-check"></i>
+                    Attendance
+                </a>
+            </li>
+
+            <li>
+                <a href="marks.html">
+                    <i class="fa-solid fa-file-lines"></i>
+                    Marks
+                </a>
+            </li>
+
+            <li>
+                <a href="#">
+                    <i class="fa-solid fa-money-bill"></i>
+                    Fees
+                </a>
+            </li>
+
+            <li>
+                <a href="settings.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+
+        </ul>
+
+    </aside>
+
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Top Bar -->
+
+        <header class="topbar">
+
+            <h1>Dashboard</h1>
+
+            <div class="profile">
+
+                <img src="https://i.pravatar.cc/100" alt="Profile">
+
+                <span>Admin</span>
+
+            </div>
+
+        </header>
+
+        <!-- Cards -->
+
+        <section class="cards">
+
+            <div class="card">
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+                <h2 id="studentsCount">250</h2>
+
+                <p>Total Students</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-chalkboard-user"></i>
+
+                <h2>20</h2>
+
+                <p>Total Teachers</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                <h2>230</h2>
+
+                <p>Today's Attendance</p>
+
+            </div>
+
+            <div class="card">
+
+                <i class="fa-solid fa-money-bill-wave"></i>
+
+                <h2>₹4,50,000</h2>
+
+                <p>Fees Collected</p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Recent Students -->
+
+        <section class="table-section">
+
+            <h2>Recent Students</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Name</th>
+
+                        <th>Class</th>
+
+                        <th>Status</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>101</td>
+
+                        <td>Rahul Sharma</td>
+
+                        <td>BCA</td>
+
+                        <td>Active</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>102</td>
+
+                        <td>Priya Singh</td>
+
+                        <td>B.Tech</td>
+
+                        <td>Active</td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>103</td>
+
+                        <td>Aman Kumar</td>
+
+                        <td>BBA</td>
+
+                        <td>Inactive</td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+<script src="script.js"></script>
+    <script src="deshboard.js"></script>
+
+</body>
+
+</html>

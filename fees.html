@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fees Management</title>
+
+    <link rel="stylesheet" href="fees.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+ 
+
+    <div class="logo">
+
+        <i class="fa-solid fa-user-graduate"></i>
+
+        <h2>StudentMS</h2>
+
+    </div>
+
+    <ul>
+
+        <li>
+            <a href="deshboard.html">
+                <i class="fa-solid fa-house"></i>
+                Dashboard
+            </a>
+        </li>
+
+        <li>
+            <a href="student.html">
+                <i class="fa-solid fa-users"></i>
+                Students
+            </a>
+        </li>
+
+        <li>
+            <a href="attentance.html">
+                <i class="fa-solid fa-calendar-check"></i>
+                Attendance
+            </a>
+        </li>
+
+        <li>
+            <a href="marks.html">
+                <i class="fa-solid fa-file-lines"></i>
+                Marks
+            </a>
+        </li>
+
+        <li class="active">
+            <a href="fees.html">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                Fees
+            </a>
+        </li>
+
+        <li>
+                <a href="settings.html">
+                    <i class="fa-solid fa-gear"></i>
+                    Settings
+                </a>
+            </li>
+
+
+    </ul>
+
+</aside>
+
+<!-- Main -->
+
+<main class="main">
+
+<div class="top">
+
+<h1>Fees Management</h1>
+
+<button id="saveFees">
+
+<i class="fa-solid fa-floppy-disk"></i>
+
+Save Fees
+
+</button>
+
+</div>
+
+<!-- Summary Cards -->
+
+<div class="cards">
+
+<div class="card">
+
+<h3>Total Fees</h3>
+
+<h2 id="totalFees">₹0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Paid Fees</h3>
+
+<h2 id="paidFees">₹0</h2>
+
+</div>
+
+<div class="card">
+
+<h3>Pending Fees</h3>
+
+<h2 id="pendingFees">₹0</h2>
+
+</div>
+
+</div>
+
+<!-- Search -->
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchStudent"
+placeholder="Search Student">
+
+</div>
+
+<!-- Table -->
+
+<div class="table-container">
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>ID</th>
+
+<th>Name</th>
+
+<th>Course</th>
+
+<th>Total Fees</th>
+
+<th>Paid</th>
+
+<th>Due</th>
+
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+<tbody id="feesTable">
+
+</tbody>
+
+</table>
+
+</div>
+
+</main>
+
+<script src="script.js"></script>
+
+<script src="fees.js"></script>
+
+</body>
+</html>
